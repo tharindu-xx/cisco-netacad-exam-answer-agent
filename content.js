@@ -9,7 +9,7 @@
   if (document.getElementById('cqa-shadow-host')) return;
 
   // ─── CONSTANTS ───────────────────────────────────────────────────────────────
-  const GEMINI_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent';
+  const GEMINI_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent';
 
   const QUESTION_SELECTORS = [
     '[class*="question-text"]',
@@ -968,7 +968,7 @@ Always be accurate and concise. If unsure, provide the most likely answer based 
             <div class="cqa-settings-title">About</div>
             <div class="cqa-info-box">
               🤖 <strong>Cisco Quiz Agent v1.0</strong><br>
-              AI model: Gemini 2.0 Flash<br>
+              AI model: Gemini 1.5 Flash<br>
               Works on: netacad.com, skillsforall.com<br>
               Supports: MCQ, Matching, True/False, Ordering, Fill-in-blank
             </div>
