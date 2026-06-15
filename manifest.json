@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "Cisco Quiz Agent",
+  "version": "1.0.0",
+  "description": "AI-powered assistant for Cisco IT Support Essentials quizzes on NetAcad. Reads quiz questions automatically and provides instant Gemini-powered answers.",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "*://*.netacad.com/*",
+    "*://*.skillsforall.com/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.netacad.com/*",
+        "*://*.skillsforall.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "Cisco Quiz Agent"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cisco Quiz Agent — Settings</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-header">
+    <div class="popup-logo">
+      <div class="popup-logo-icon">🧠</div>
+      <div>
+        <div class="popup-title">Cisco <span>Quiz Agent</span></div>
+        <div class="popup-subtitle">v1.0 · Gemini 2.0 Flash</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="popup-body">
+    <div class="section-label">Gemini API Key</div>
+    <div class="input-group">
+      <input type="password" id="api-key" placeholder="AIzaSy…" autocomplete="off">
+      <button id="toggle-visibility" class="icon-btn" title="Show/Hide">👁</button>
+    </div>
+    <div class="key-status" id="key-status"></div>
+
+    <button id="save-btn" class="btn-primary">💾 Save API Key</button>
+
+    <div class="divider"></div>
+
+    <div class="section-label">Quick Links</div>
+    <a href="https://aistudio.google.com/app/apikey" target="_blank" class="link-btn">
+      🔑 Get Free API Key from AI Studio
+    </a>
+    <a href="https://www.netacad.com" target="_blank" class="link-btn">
+      🌐 Open NetAcad
+    </a>
+
+    <div class="divider"></div>
+    <div class="info-box">
+      <strong>How to use:</strong><br>
+      1. Save your API key above<br>
+      2. Navigate to a NetAcad quiz<br>
+      3. Click the 🧠 panel on the right<br>
+      4. Hit <em>Detect Question</em> → <em>Solve with AI</em>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
